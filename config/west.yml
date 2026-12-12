@@ -12,11 +12,11 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: v0.3.0
+      revision: v0.3
       import: app/west.yml
     - name: zmk-nice-view-mod
       remote: igresc
-      revision: main
+      revision: 50aab11c8f37f0f2666cc813601e63d9fa0f008b # main as of 2024-11-14
     - name: nice-view-gem
       remote: m165437
       revision: v0.3.0
